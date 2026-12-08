@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#123d34">
+  <meta name="description" content="Organiza las actividades de tu proyecto, registra los avances y revisa las entregas del equipo en GroupFlow.">
+  <title>Panel del proyecto · GroupFlow</title>
+  <link rel="icon" href="mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css?v=5">
+  <script defer src="app.js?v=5"></script>
+</head>
+<body>
+  <a href="#contenido" id="skip">Ir al contenido</a>
+  <aside class="sidebar" id="sidebar">
+    <a class="brand" href="#panel"><img src="mark.svg" alt="" width="33" height="33">GroupFlow</a>
+    <nav id="nav" aria-label="Navegación principal"></nav>
+    <div class="sidefoot">
+      <a href="#ayuda" id="help-link"></a>
+      <div class="workspace"><span class="workspace-mark" aria-hidden="true">GF</span><div><strong id="workspace-title">Mi proyecto</strong><small>Espacio académico</small></div></div>
+    </div>
+  </aside>
+  <button id="scrim" aria-label="Cerrar menú" hidden></button>
+  <div class="shell">
+    <header class="topbar"><button class="iconbtn mobile" id="menu" aria-label="Abrir menú" aria-controls="sidebar" aria-expanded="false"></button><div class="crumb"><span>Espacio de trabajo</span><i>/</i><b id="crumb"></b></div><a class="tophelp iconbtn" href="#ayuda" aria-label="Guía de GroupFlow" id="tophelp"></a></header>
+    <main id="contenido" tabindex="-1"></main>
+    <footer><span>GroupFlow</span><span>Guardado en este navegador</span></footer>
+  </div>
+  <dialog id="dialog" aria-labelledby="dialog-title"><div id="dialog-body"></div></dialog>
+  <div id="notice" class="notice" hidden><span id="notice-text" role="status"></span><button type="button" id="undo" hidden>Deshacer</button><button id="dismiss" aria-label="Cerrar aviso">×</button></div>
+</body>
+</html>

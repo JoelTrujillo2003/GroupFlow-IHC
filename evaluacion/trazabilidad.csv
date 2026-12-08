@@ -1,0 +1,6 @@
+necesidades,decisiones,hallazgos_origen,mejora,descripcion
+N3,D3,C-01,M1,Historial de versiones y recuperación de cambios
+"N1, N4",D4,"C-02, C-10",M2,"Selección de plazo por año, mes y día, con límites y significado explícito"
+"N2, N6","D3, D6",C-09,M3,Confirmación de aprobación y solicitud de corrección
+"N1, N2, N5","D1, D2, D5","C-04, C-07, C-12, C-13",M4,"Búsqueda, filtros, último avance y consulta diferenciada de responsable y plazo"
+"N2, N6","D2, D6",C-05,M5,"Contadores separados para pendiente, desarrollo, revisión y aprobación"
